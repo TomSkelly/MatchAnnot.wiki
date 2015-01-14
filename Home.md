@@ -6,6 +6,6 @@ MatchAnnot is a collection of Python scripts which can be used to analyze the ou
 
 * **clusterView.py**: Read the output of matchAnnot.py and the annotations GTF file used to produce it. Produce a plot showing the exon-by-exon alignment of the annotations and the IsoSeq clusters. The plot includes only genomic regions containing exons (from either annotations or clusters). This addresses the scale problem encountered when using a standard genome browser to examine transcripts emanating from genes with large intronic regions.
 
-For more on clusterView, see:
+    For more on clusterView, see:
 
-* [[How to Interpret clusterView Plots]]
+    * [[How to Interpret clusterView Plots]]
