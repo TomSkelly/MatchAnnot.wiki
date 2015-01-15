@@ -11,7 +11,7 @@ Here is an example of clusterView output:
 
 ![](https://raw.githubusercontent.com/TomSkelly/MatchAnnot/master/images/cv_Ldb3.png) 
 
-(The original is in the ../images subdirectory of the matchAnnot distribution, if you'd like to have a closer look with your favorite image viewer.)
+(The original is in the ../images subdirectory of the matchAnnot distribution, if you'd like to have a closer look with your favorite image viewer. Or just do "View Image" in your browser.)
 
 Here is how to read the plot:
 
