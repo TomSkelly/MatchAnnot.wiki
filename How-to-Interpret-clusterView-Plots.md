@@ -17,7 +17,7 @@ Here is how to read the plot:
 
 * The plot shows five annotations (in green) and 11 clusters (in blue) for the gene Ldb3 in Mouse. These are stacked vertically, with names along the Y axis. clusterView attempts to group "similar" clusters and annotations vertically.
 * The X axis is discontinuous: It only shows regions of sequence which contain exons (either from clusters or annotations). By squeezing out intronic regions, we are able to dedicate our real estate to the interesting (exon-bearing) regions).
-* The exon-bearing regions are separated by red vertical lines denoting introns-only regions of the genomic sequence. A red vertical line may represent an intronic region which is quite large (e.g., 100Kb).
+* The exon-bearing regions are separated by red vertical lines denoting introns-only regions of the genomic sequence. A red vertical line may represent an intronic region which is quite large (e.g., 100Kb). An exon region may contain more than one exon for a given transcript, if the exons of all the transcripts overlap so that the region is completely covered by exons.
 * There are two scales provided for the X axis. The upper scale shows the genomic start coordinates of the regions; the lower scale shows the end coordinates. (Unfortunately, there isn't room for coordinates for every boundary, so they are present only where they fit.) Note that in the above plot the gene of interest is on the reverse strand. The plot shows the mRNA in 5'-to-3' orientation, so the X-axis genomic coordinates are decreasing.
 * The small arrows indicate start (in green) and stop (in red) codons in the annotation data.
 
