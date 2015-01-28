@@ -8,10 +8,10 @@ MatchAnnot expects the following inputs:
     --outpickle    Output file for matches in pickle format, used by clusterView (Optional)
     (pipe or arg)  SAM file of IsoSeq transcripts aligned to genomic reference (Mandatory).
 
-The annotations file can be in standard GTF format (as with GENCODE), an alternate (more forgiving) format, or in python's pickle format. It turns out that annotation files from various sources vary quite a bit in format. If '--format standard' doesn't work for you, try '--format alt'. You can also pickle a 'standard' file, using the pickleAnnot.py script. A pickled file loads a little more quickly, and take a bit less room, but there's not a lot to be gained.
+The annotations file can be in standard GTF format (as with [GENCODE](http://www.gencodegenes.org)), an alternate (more forgiving) format, or in python's pickle format. It turns out that annotation files from various sources vary quite a bit in format. If '--format standard' doesn't work for you, try '--format alt'. You can also pickle a 'standard' file, using the pickleAnnot.py script. A pickled file loads a little more quickly, and take a bit less room, but there's not a lot to be gained.
 
 You'll probably want to create a pickled version of the output, using '--outpickle <filename>'. If you want to run clusterView, you will need that as input.
 
 If you have the cluster_report.csv file produced by IsoSeq, you can pass that to matchAnnot with the '--clusters <filename>' option. matchAnnot output will then include lines listing the individual full-length and partial reads-of-insert that comprise each cluster. OTOH, there may be a lot of reads, and the output isn't always useful, so you may want to skip this option.
 
-The input SAM file can be specified either as the last argument on the command line (without a keyword), or can be piped in with |. The file should be sorted by chromosome and coordinate (e.g., with 'samtools sort'). It's also useful for the SAM lines to include an MD string
+The input [SAM file](http://samtools.github.io/hts-specs/SAMv1.pdf) can be specified either as the last argument on the command line (without a keyword), or can be piped in with |. The file should be sorted by chromosome and coordinate (e.g., with ['samtools sort'](http://www.htslib.org/)). It's also useful for the SAM lines to include an MD string
