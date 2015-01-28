@@ -1,3 +1,3 @@
 # How To Install MatchAnnot
 
-MatchAnnot is easy to install. From the github code page, 
+MatchAnnot is easy to install. From the github code page, use the "Download ZIP" button. This will download a file named MatchAnnot-master.zip. In the direcctory where you want to install it, do `unzip MatchAnnot-master.zip`. That will create a subdirectory named MatchAnnot-master containing the python executable scripts and modules. The scripts, such as matchAnnot.py and clusterView.py, can be run directly from the command line. You need to let the shell know where to find them. You can do this either by using a fully qualified name for the script, or by including the MatchAnnot-master directory in your $PATH.
