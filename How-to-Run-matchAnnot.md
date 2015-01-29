@@ -1,12 +1,20 @@
 # How to Run matchAnnot
 
+Run matchAnnot from the command line, as follows:
+
+```
+~skellytf/MatchAnnot-master/matchAnnot.py --gtf gencode.v19.annotation.gtf myData.sam > annotations.out
+```
+
 MatchAnnot expects the following inputs:
 
-    --gtf          Annotation file, in format as described by --format option (Mandatory).
-    --format       Format of annotation file: 'standard', 'alt' or 'pickle' (default: standard).
-    --clusters     cluster_report.csv as produced by IsoSeq (Optional).
-    --outpickle    Output file for matches in pickle format, used by clusterView (Optional)
-    (pipe or arg)  SAM file of IsoSeq transcripts aligned to genomic reference (Mandatory).
+```
+--gtf          Annotation file, in format as described by --format option (Mandatory).
+--format       Format of annotation file: 'standard', 'alt' or 'pickle' (default: standard).
+--clusters     cluster_report.csv as produced by IsoSeq (Optional).
+--outpickle    Output file for matches in pickle format, used by clusterView (Optional)
+(pipe or arg)  SAM file of IsoSeq transcripts aligned to genomic reference (Mandatory).
+```
 
 The annotations file can be in standard GTF format (as with [GENCODE](http://www.gencodegenes.org)), an alternate (more forgiving) format, or in python's pickle format. It turns out that annotation files from various sources vary quite a bit in format. If '--format standard' doesn't work for you, try '--format alt'. You can also pickle a 'standard' file, using the pickleAnnot.py script. A pickled file loads a little more quickly, and take a bit less room, but there's not a lot to be gained.
 
