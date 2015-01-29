@@ -2,7 +2,9 @@
 
 Run matchAnnot from the command line, as follows:
 
-> ~skellytf/MatchAnnot-master/matchAnnot.py --gtf gencode.v19.annotation.gtf myData.sam > annotations.out
+```
+~skellytf/MatchAnnot-master/matchAnnot.py --gtf gencode.v19.annotation.gtf myData.sam > annotations.out
+```
 
 MatchAnnot expects the following inputs:
 
