@@ -17,4 +17,5 @@ The main scripts include:
 
     For more on clusterView, see:
 
+    * [[How to Run clusterView]]
     * [[How to Interpret clusterView Plots]]
