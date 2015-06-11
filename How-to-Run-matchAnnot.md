@@ -28,6 +28,8 @@ reference supplied to STAR was created using the GRCh38 human reference
 and the GENCODE-22 annotations file:
 (ftp://ftp.sanger.ac.uk/pub/gencode/Gencode_human/release_22/gencode.v22.annotation.gtf.gz)
 
+Care should be taken that the versions of the genomic reference and the annotation file match. For example, the GENCODE-22 annotations are based on the GRCh38 reference. If you mix versions, you will get meaningless results. Also make sure that the chromosome names match between the two files. 
+
 The input [SAM file](http://samtools.github.io/hts-specs/SAMv1.pdf) can be specified either as the last argument on the command line (without a keyword), or can be piped in with |. The file should be sorted by chromosome and coordinate (e.g., with ['samtools sort'](http://www.htslib.org/)).
 
 It's also useful for the SAM lines to include an MD string, which is used, along with the CIGAR string, to describe the differences between the aligned sequence and the reference. According to the SAM spec, the MD string is optional, and not all aligners include it in their output. You can add it after the fact to an existing SAM file using 'samtools calmd'. If an MD string is present in a SAM line, the exon: lines in the matchAnnot output include the number of substitution errors in the exon, and an overall Q score for the exon.
