@@ -24,10 +24,9 @@ If you have the cluster_report.csv file produced by IsoSeq, you can pass that to
 
 The aligner used must be splice-aware. MatchAnnot has been developed
 using the STAR aligner (http://code.google.com/p/rna-star). The
-reference supplied to STAR was created using the hg19 human reference
-and the GENCODE-19 annotations file:
+reference supplied to STAR was created using the GRCh38 human reference
+and the GENCODE-22 annotations file:
 (ftp://ftp.sanger.ac.uk/pub/gencode/Gencode_human/release_22/gencode.v22.annotation.gtf.gz)
-
 
 The input [SAM file](http://samtools.github.io/hts-specs/SAMv1.pdf) can be specified either as the last argument on the command line (without a keyword), or can be piped in with |. The file should be sorted by chromosome and coordinate (e.g., with ['samtools sort'](http://www.htslib.org/)).
 
